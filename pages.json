@@ -1,0 +1,18 @@
+{
+  "pages": [
+    {
+      "path": "pages/health-food/health-food",
+      "style": {
+        "navigationBarTitleText": "健康饮食",
+        "navigationBarBackgroundColor": "#43a047",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "健康饮食",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  }
+}

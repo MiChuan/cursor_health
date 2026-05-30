@@ -1,3 +1,10 @@
+# Node / uni-app
+node_modules/
+dist/
+unpackage/
+.DS_Store
+*.local
+
 # Prerequisites
 *.d
 
